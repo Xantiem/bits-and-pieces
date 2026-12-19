@@ -1,0 +1,2 @@
+gcc json.c 
+./a.out
